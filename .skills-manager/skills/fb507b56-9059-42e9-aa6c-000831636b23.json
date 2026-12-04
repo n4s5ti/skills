@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "fb507b56-9059-42e9-aa6c-000831636b23",
+  "path": "greploop",
+  "path_key": "greploop",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}

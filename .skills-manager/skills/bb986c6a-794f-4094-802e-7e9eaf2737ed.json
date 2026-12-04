@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "bb986c6a-794f-4094-802e-7e9eaf2737ed",
+  "path": "cli-review",
+  "path_key": "cli-review",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "import",
+    "ref": null,
+    "subpath": null,
+    "branch": null
+  }
+}
