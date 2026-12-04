@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "skill_id": "3183c5b2-4830-4102-b304-446c94d8fb83",
+  "path": "rust-best-practices",
+  "path_key": "rust-best-practices",
+  "enabled": true,
+  "tags": [],
+  "source": {
+    "type": "git",
+    "ref": "https://github.com/portless-rs/portless/tree/main/.agents/skills/rust-best-practices",
+    "subpath": ".agents/skills/rust-best-practices",
+    "branch": "main"
+  }
+}
